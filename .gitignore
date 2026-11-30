@@ -12,6 +12,7 @@ db.sqlite3
 media/
 items/
 qrcodes/
+staticfiles/
 
 # Local configuration
 myapp/creds.py
