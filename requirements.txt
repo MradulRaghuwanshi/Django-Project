@@ -1,0 +1,12 @@
+Django>=4.2,<5.0
+qrcode[pil]
+openpyxl
+pandas
+pyttsx3
+SpeechRecognition
+Pillow
+opencv-python
+numpy
+imgbeddings
+hugchat
+requests
